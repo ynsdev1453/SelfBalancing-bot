@@ -29,7 +29,8 @@ Follow these guides in order:
 | 1 | [Components](hardware/components/components.md) | Get the parts, or pick an alternative |
 | 2 | [Wiring](hardware/wiring/wiring.md) | Build the electronics, up to and including step 10 |
 | 3 | [Flashing](docs/flashing.md) | Install ESP-IDF **v5.4** and pair both boards |
-| 4 | [Calibration](docs/calibration.md) | Measure your own sensor and motors, and tune the balance |
+| 4 | [Assembly](docs/assembly.md) | Put the 3D-printed robot together and run the wires |
+| 5 | [Calibration](docs/calibration.md) | Measure your own sensor and motors, and tune the balance |
 
 **Read [Lessons learned](docs/lessons-learned.md) before you buy parts.** It explains what went wrong for us, which batteries you can choose and how to prevent motor noise.
 
@@ -66,7 +67,7 @@ ESP-IDF v5.5 and newer do **not** work without a code change. See [Flashing](doc
 
 ```text
 3d-design/robot-design/       STL files and assembly drawing
-docs/                         Flashing, calibration and lessons learned
+docs/                         Flashing, assembly, calibration and lessons learned
 firmware_robot_v7/firmware/
   cyd/                        Firmware for the screen
   esp32s3/                    Firmware for balancing

@@ -46,7 +46,7 @@ We built this robot on a **perfboard**, but other methods work too. The connecti
 
 - Solder female pin headers for the ESP32-S3 and MPU6050, so you can remove or replace them.
 - Use thicker wire for battery and motor power than for signals.
-- Place the parts and check that everything fits inside the body before soldering.
+- Place the parts and check that everything fits inside the body before soldering. Put the motor wires through the body first, as shown in the [assembly guide](../../docs/assembly.md#step-6-bring-in-the-motor-wires).
 
 ## 3. Safety rules
 

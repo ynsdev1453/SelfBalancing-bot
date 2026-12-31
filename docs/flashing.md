@@ -113,7 +113,7 @@ This means the CYD is reachable, and the face on the screen changes.
 
 ## 6. Next step
 
-Continue with [Calibration](calibration.md) before you let the robot balance. The values in the code belong to our sensor and motors.
+Put the robot together with the [assembly guide](assembly.md). Then do the [calibration](calibration.md) before you let the robot balance. The values in the code belong to our sensor and motors.
 
 ## Troubleshooting
 
