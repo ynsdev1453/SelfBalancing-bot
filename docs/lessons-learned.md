@@ -17,6 +17,7 @@ What went wrong while building this robot, how we solved it, and what we would d
 | The **LiPo cells** broke while we moved them | Switched to 18650 cells | Never glue or heat a battery |
 | The **first 3D print** was weak and not practical | Made several new versions | Measure all parts first, and leave room for wires and connectors |
 | Finished wiring had to be **unsoldered**, because the wires had to go through holes in the body | Soldered it again | Put the wires through the body before you solder them |
+| We had **never used threaded inserts** and did not write down which size we took | Used what we had and what fitted | Choose one screw size first, and test it in a small print. See the [assembly guide](assembly.md#2-screws-and-tools) |
 | Loose wires took too much space | Moved everything to a perfboard | Test on a breadboard first, and solder last |
 | The CYD **lost its connection** when the motors suddenly needed a lot of power | Added a 1000 µF capacitor, which helped but did not solve it | See [Reduce motor noise](#3-reduce-motor-noise) |
 | Our **first plan was too big**: two robots with lasers and distance sensors | Focused on balancing and the face | Make one robot balance first, then add extras |
@@ -32,14 +33,14 @@ Our first version used:
 | 1 | Step-down converter, 6 V | Motors, from two cells in series |
 | 2 | Step-up converter, 5 V | ESP32-S3 and CYD, from one cell each |
 
-A TP4056 charges **one** 3.7 V cell, so every cell needed its own module. The 3D model had a small edge inside the body to hold these four modules.
+A TP4056 charges **one** 3.7 V cell, so every cell needed its own module. The 3D model has a small shelf inside the body for these four modules, with four slots for their USB ports.
 
 The cells were glued in place. When we moved them to a new body, we used a heat gun to loosen them. They started to smoke and could not be used again.
 
 > [!WARNING]
 > **Never heat a battery, and do not glue it in place.** Use a holder, a strap or hook-and-loop tape, so you can remove it safely.
 
-We then switched to 18650 cells with a built-in USB-C port. They have more capacity (2500 mAh) and need no TP4056 modules, so we **removed the edge** from the 3D model. If you want to use TP4056 modules, add your own mounting place to the body.
+We then switched to 18650 cells with a built-in USB-C port. They have more capacity (2500 mAh) and need no TP4056 modules, so we no longer needed the shelf and removed it. We do **not** have a file of that version, so the 3D model in this repository **still has the shelf**. That is useful if you choose TP4056 modules. If you use 18650 cells, you can leave it or remove it yourself in a CAD program.
 
 ## 2. Choose your own batteries
 

@@ -5,7 +5,7 @@ How to put the 3D-printed robot together, which screws you need and where the wi
 Test the electronics on your desk first, with the [wiring](../hardware/wiring/wiring.md) and [flashing](flashing.md) guides. Repairs are much harder once everything is inside the body.
 
 > [!NOTE]
-> The screw sizes and pictures are based on measurements of the 3D files. Screw length depends on your print and inserts, so test one screw of each length before you buy or tighten them all.
+> **We do not know exactly which inserts and screws we used.** This was our first time working with inserts, so we took what we had and used what fitted. The sizes in this guide are a recommendation, based on measurements of the 3D files. Test one insert and one screw of each length in your own print before you use them all.
 
 ## 1. Print the parts
 
@@ -24,7 +24,7 @@ The `Been1` and `been2` halves have the same shape, so you cannot mix up left an
 
 ## 2. Screws and tools
 
-Everything uses **M4**. The holes are 4.5 mm where a screw passes through, and 6 mm where a threaded insert goes.
+We recommend **M4**, because it fits the holes in the 3D files: 4.5 mm where a screw passes through, and 6 mm where a threaded insert goes. Other sizes can work too, as long as the insert sits tight and the screw matches it.
 
 | Qty | Part | Where |
 |---|---|---|
@@ -119,10 +119,15 @@ The bottom of the body has two rectangular holes of 7 × 10 mm, one on each side
 
 ### Step 7: Place the electronics
 
-Place everything loosely first, check that it fits, and only then fix it.
+**How we did it:** we put the perfboard in first and stacked everything else on top of it. In our first version, the TP4056 modules were on the shelf at the back, with their USB ports in the four small slots.
+
+You can choose your own layout. Place everything loosely first, check that it fits, and only then fix it. Put something that does not conduct, such as foam or thick tape, between stacked parts, so they cannot short each other.
+
+These places are our **advice**, not exactly how our robot was built:
 
 | Part | Place | Why |
 |---|---|---|
+| **Perfboard** | First, at the bottom | It is the largest part, and everything connects to it |
 | **Switches** | In the rectangular openings at the back. There are three, and you need two | Easy to reach |
 | **CYD** | On the four pins behind the screen opening | See below |
 | **MPU6050** | Flat and firmly fixed, **component side down**, X arrow pointing **away from the screen** | It must not be able to move at all |
@@ -133,7 +138,7 @@ Place everything loosely first, check that it fits, and only then fix it.
 - **CYD:** place it on the pins with the screen facing out. Plug in or solder its power wires first. Fix the board with a little hot glue on the pins, not on the screen.
 - **MPU6050:** use screws or thin, strong tape. Do not use thick, soft foam, because the sensor then moves separately from the robot.
 - **Batteries:** use hook-and-loop tape or a strap. [Never glue them](lessons-learned.md#from-lipo-to-18650). Leave them out until step 9.
-- The four small slots at the back and the shelf fit the TP4056 charging modules of our first version. You do not need them for 18650 cells.
+- **Shelf and four small slots:** these are for TP4056 modules. With 18650 cells you do not need them. If the shelf is in the way, remove it in a CAD program before you print. We do not have a file without the shelf.
 
 ### Step 8: Connect and tidy the wires
 

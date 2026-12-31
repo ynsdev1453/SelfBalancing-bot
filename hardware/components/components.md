@@ -33,7 +33,7 @@ See [wiring.md](../wiring/wiring.md) for how to connect everything.
 | 2 | Wheels for TT motors |
 | 1 set | 3D-printed body (top and bottom) and legs |
 | 1 | Perfboard |
-| 14 | M4 heat-set insert, 4 mm long |
+| 14 | M4 heat-set insert, 4 mm long (recommended, we did not note our own size) |
 | 14 | M4 screw: 6× 18 mm, 4× 20 mm and 4× 16 mm, with 6 washers. See the [assembly guide](../../docs/assembly.md#2-screws-and-tools) |
 | - | Wire, solder, heat shrink, cable ties |
 
