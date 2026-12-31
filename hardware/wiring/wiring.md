@@ -163,7 +163,11 @@ Place the capacitor as close to the H-bridge as possible. **Check its polarity t
 | Motor 1, both terminals | Left motor |
 | Motor 2, both terminals | Right motor |
 
-Polarity does not matter yet. You correct the direction in step 11. Keep the motor wires away from the ESP32-S3 antenna and the MPU6050 wires.
+Polarity does not matter yet. You correct the direction in step 11.
+
+**Twist the two wires of each motor around each other**, about one turn per centimetre. Do the same with the **+** and **-** of each battery pack. This reduces noise. See [Reduce motor noise](../../docs/lessons-learned.md#3-reduce-motor-noise) for this and for shielding.
+
+Keep the motor wires away from the ESP32-S3 antenna and the MPU6050 wires.
 
 ### Step 10: Check before powering on
 
@@ -214,6 +218,6 @@ The CYD only needs **VIN** and **GND**. Its display and touchscreen are already 
 | Works sometimes, or fails when the robot moves | Loose breadboard wires or bad solder joints |
 | One wheel turns the wrong way | Swap that motor's two wires |
 | Both wheels drive away from the fall | Swap the wires of both motors, or check the MPU6050 orientation |
-| ESP32-S3 restarts when the motors accelerate | Capacitor, ground wiring, distance between motor and signal wires (known issue) |
+| ESP32-S3 restarts when the motors accelerate | Capacitor, ground wiring, distance between motor and signal wires (known issue). See [Reduce motor noise](../../docs/lessons-learned.md#3-reduce-motor-noise) |
 | Robot leans or drives to one side | Calibrate again: restart it while holding it upright. With a different MPU6050, also measure `GY_OFFSET` again ([calibration guide](../../docs/calibration.md)) |
-| CYD shows the connection-lost face | `CYD_MAC` in `Bericht.hpp`, ESP32-S3 power, motor wires close to the antenna |
+| CYD shows the connection-lost face | `CYD_MAC` in `Bericht.hpp`, ESP32-S3 power, motor wires close to the antenna. If it only happens when the motors work hard, see [Reduce motor noise](../../docs/lessons-learned.md#3-reduce-motor-noise) |

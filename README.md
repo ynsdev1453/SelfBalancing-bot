@@ -31,6 +31,8 @@ Follow these guides in order:
 | 3 | [Flashing](docs/flashing.md) | Install ESP-IDF **v5.4** and pair both boards |
 | 4 | [Calibration](docs/calibration.md) | Measure your own sensor and motors, and tune the balance |
 
+**Read [Lessons learned](docs/lessons-learned.md) before you buy parts.** It explains what went wrong for us, which batteries you can choose and how to prevent motor noise.
+
 The 3D-print files are in [`3d-design/robot-design`](3d-design/robot-design).
 
 > [!IMPORTANT]
@@ -64,7 +66,7 @@ ESP-IDF v5.5 and newer do **not** work without a code change. See [Flashing](doc
 
 ```text
 3d-design/robot-design/       STL files and assembly drawing
-docs/                         Flashing and calibration guides
+docs/                         Flashing, calibration and lessons learned
 firmware_robot_v7/firmware/
   cyd/                        Firmware for the screen
   esp32s3/                    Firmware for balancing
@@ -96,8 +98,10 @@ testing-value/test_s3_meting/ Measurement program for calibration
 
 ## Known issues
 
-- The ESP32-S3 sometimes restarts when the motors accelerate or stop suddenly. A 1000 µF capacitor on the H-bridge input helps, but does not fully solve it.
+- The ESP32-S3 sometimes restarts when the motors accelerate or stop suddenly. A 1000 µF capacitor on the H-bridge input helps, but does not fully solve it. See [Reduce motor noise](docs/lessons-learned.md#3-reduce-motor-noise).
 - The robot has no wheel encoders. It estimates its speed from the motor command, so it can slowly drift.
+
+More ideas for improvement are in [Lessons learned](docs/lessons-learned.md#4-what-could-be-better).
 
 ## Credits
 

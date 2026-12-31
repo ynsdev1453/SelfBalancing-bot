@@ -60,10 +60,13 @@ Both controllers must be ESP32-family boards, because they communicate over ESP-
 | Instead of | You can use | What changes |
 |---|---|---|
 | 18650 cells with USB-C | Normal protected 18650 cells with a separate charger | Same wiring. Often the easiest option to find. |
+| 18650 cells with USB-C | 1S LiPo cells, each with a TP4056 module | Our first version. Lighter, but easily damaged. See [Choose your own batteries](../../docs/lessons-learned.md#2-choose-your-own-batteries). |
 | Two 18650 packs | Two 2S LiPo packs | Lighter, but needs a balance charger and careful handling. |
 | Pack 1 and the 5 V converter | Small USB power bank | No converter needed. Some power banks switch off when little current is used. |
 | Step-down converters | Any adjustable buck converter module, such as MP1584EN or LM2596 | Choose one that can handle the motor peaks. An LM2596 needs a larger voltage difference, so the 6 V output can drop when the battery gets low. |
 | 1000 µF capacitor | 470 µF, or two 470 µF in parallel | One 470 µF capacitor absorbs less. Use 16 V or higher. |
+
+You can also use [fewer than four cells](../../docs/lessons-learned.md#fewer-cells-is-also-possible).
 
 **Avoid:** 9 V block batteries. They cannot deliver enough current for the motors.
 
